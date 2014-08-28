@@ -1,4 +1,4 @@
-<h1>About</h1>
+# About
 
 This project was started at the request of Aideron Technologies CEO in 2013. This software is basically an advanced prototype.
 Code beauty was not a priority, moreover this is not in objective PHP, just plain-old structural PHP.

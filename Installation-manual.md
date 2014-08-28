@@ -48,17 +48,3 @@ password should be be changed in `Settings` as soon as possible.
 
   `*/15 * * * * 	[path-to-php]/php [path-to-lmeve]/bin/poller.php`
   
-<h1>Credits and copyrights</h1>
-
-* LMeve by Lukasz "Lukas Rox" Pozniak
-
-* LMframework v3 by 2005-2014 Lukasz Pozniak
-
-* rixxjavix.css skin by Bryan K. "Rixx Javix" Ward
-
-<h3>Thanks!</h3>
-
-* TheAhmosis and Razeu - it's their idea that I had the pleasure to wrap in code
-* Crysis McNally - for excellent ideas and thorough testing
-* Aideron Technologies - for excellent closed beta
-* CCP Games - for making such a great game and providing API for us, developer kind, to tinker with

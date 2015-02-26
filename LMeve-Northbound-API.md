@@ -15,7 +15,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 **Example output**
 
-`api.php?key=<API-KEY>&endpoint=MATERIALS&typeID=653&melevel=0`
+`api.php?key=<API-KEY>&endpoint=MATERIALS&typeID=653&meLevel=0`
 
 `[{"typeID":"34","typeName":"Tritanium","quantity":82222,"melevel":0,"consumed":"0"},{"typeID":"35","typeName":"Pyerite","quantity":9333,"melevel":0,"consumed":"0"},{"typeID":"36","typeName":"Mexallon","quantity":3889,"melevel":0,"consumed":"0"},{"typeID":"37","typeName":"Isogen","quantity":667,"melevel":0,"consumed":"0"},{"typeID":"38","typeName":"Nocxium","quantity":133,"melevel":0,"consumed":"0"},{"typeID":"39","typeName":"Zydrine","quantity":44,"melevel":0,"consumed":"0"},{"typeID":"40","typeName":"Megacyte","quantity":6,"melevel":0,"consumed":"0"}]`
 

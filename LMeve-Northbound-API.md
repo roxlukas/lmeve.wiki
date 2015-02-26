@@ -45,15 +45,33 @@ api.php?key=[API-KEY]&endpoint=INVTYPES&typeID=653
 * groupID (int) - optional, groupID to show
 * categoryID (int) - optional, categoryID to show
 
+**Example output**
+
+api.php?key=[API-KEY]&endpoint=INVGROUPS&groupID=55
+
+`[{"groupID":"55","categoryID":"7","groupName":"Projectile Weapon","description":"","iconID":"384","useBasePrice":"0","allowManufacture":"1","allowRecycler":"1","anchored":"0","anchorable":"0","fittableNonSingleton":"0","published":"1"}]`
+
 ### INVCATEGORIES
 
 * key (string) - mandatory, LMeve Northbound API Key
 * categoryID (int) - optional, categoryID to show
 
+**Example output**
+
+api.php?key=[API-KEY]&endpoint=INVCATEGORIES&categoryID=6
+
+`[{"categoryID":"6","categoryName":"Ship","description":"","iconID":null,"published":"1"}]`
+
 ### GRAPHICID
 
 * key (string) - mandatory, LMeve Northbound API Key
 * typeID (int) - mandatory, typeID of the item
+
+**Example output**
+
+api.php?key=[API-KEY]&endpoint=GRAPHICID&typeID=653
+
+`{"typeID":"653","groupID":"28","typeName":"Wreathe","graphicID":"310","description":"Minmatar Industrial Wreathe","graphicFile":"res:\/dx9\/Model\/Ship\/Minmatar\/Industrial\/MI3\/MI3_T1.red","sofFactionName":"minmatarbase","sofHullName":"mi3_t1","sofRaceName":"minmatar"}`
 
 ### ALLGRAPHICIDS
 
@@ -63,3 +81,9 @@ Obsolete endpoint - do not use
 
 * key (string) - mandatory, LMeve Northbound API Key
 * groupID (int) - optional, groupID to show
+
+**Example output**
+
+api.php?key=[API-KEY]&endpoint=GRAPHICIDS&groupID=25
+
+`[{"typeID":"582","groupID":"25","typeName":"Bantam","graphicID":"38","description":"Caldari Frigate Bantam","graphicFile":"res:\/dx9\/model\/ship\/caldari\/Frigate\/CF1\/CF1_T1.red","sofFactionName":"caldaribase","sofHullName":"cf1_t1","sofRaceName":"caldari"},{"typeID":"583","groupID":"25","typeName":"Condor","graphicID":"39","description":"Caldari Frigate Condor","graphicFile":"res:\/dx9\/model\/ship\/caldari\/Frigate\/CF2\/CF2_T1.red","sofFactionName":"caldaribase","sofHullName":"cf2_t1","sofRaceName":"caldari"},{"typeID":"584","groupID":"25","typeName":"Griffin","graphicID":"40","description":"Caldari Frigate Griffin","graphicFile":"res:\/dx9\/model\/ship\/caldari\/Frigate\/CF4\/CF4_T1.red","sofFactionName":"caldaribase","sofHullName":"cf4_t1","sofRaceName":"caldari"}, ... ]`

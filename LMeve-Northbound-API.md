@@ -1,5 +1,7 @@
 LMeve offers a JSON API to access data that can be useful to other third party apps.
 
+Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", and then click "Create key".
+
 ## Usage
 
 http://lmevehost.com/api.php?endpoint=ENDPOINT&key=KEY[&params=params]

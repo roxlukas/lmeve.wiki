@@ -24,7 +24,7 @@ api.php?key=[API-KEY]&endpoint=MATERIALS&typeID=653&melevel=0
 
 **Example output**
 
-api.php?key=[API-KEY]&endpoint=TASKS&characterID=[some-ID]
+api.php?key=[API-KEY]&endpoint=TASKS&characterID=816121566
 
 `[{"name":"Lukas Rox","characterID":"816121566","typeName":"Reinforced Bulkheads I","typeID":"1333","activityName":"Manufacturing","activityID":"1","taskID":"792","runs":"1500","taskCreateTimestamp":"2014-12-22 08:51:02","singleton":"0","runsDone":"1500","jobsDone":"3","jobsSuccess":"1500","jobsCompleted":"3","runsCompleted":"1500"},{"name":"Lukas Rox","characterID":"816121566","typeName":"Reinforced Bulkheads II Blueprint","typeID":"1336","activityName":"Invention","activityID":"8","taskID":"790","runs":"330","taskCreateTimestamp":"2014-12-22 08:50:11","singleton":"0","runsDone":"330","jobsDone":"10","jobsSuccess":"172","jobsCompleted":"10","runsCompleted":"330"},{"name":"Lukas Rox","characterID":"816121566","typeName":"Reinforced Bulkheads II","typeID":"1335","activityName":"Manufacturing","activityID":"1","taskID":"789","runs":"1500","taskCreateTimestamp":"2014-12-22 08:50:11","singleton":"0","runsDone":"1499","jobsDone":"151","jobsSuccess":"1499","jobsCompleted":"151","runsCompleted":"1499"}]`
 

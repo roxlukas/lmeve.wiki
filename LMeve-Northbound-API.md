@@ -83,6 +83,7 @@ Obsolete endpoint - do not use
 
 * key (string) - mandatory, LMeve Northbound API Key
 * groupID (int) - optional, groupID to show
+* categoryID (int) - optional, categoryID to show (categoryID=6 - ships)
 
 **Example output**
 

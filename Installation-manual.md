@@ -31,15 +31,17 @@ Alias /lmeve /opt/lmeve/wwwroot
 
 <h3>2. Database setup</h3>
 
-* Import `./data/schema.sql` file to MySQL database before using LMeve. Remember to set the db config options in `./config/config.php`
+* Import `./data/schema.sql` file to MySQL database before using LMeve. Remember to set the db config options first in `./config/config.php`
 * Import latest static data dump (can be put in different db schema for clarity, for example you can import lmeve db to `lmeve` schema and static data in `sde_crius`. LMeve will always use SDE schema set in `$LM_EVEDB` variable in `config.php` file)
 You can download latest static data from Steve Ronuken's website: https://www.fuzzwork.co.uk/dump/
 * Copy all YAML files (the yare included in Steve Ronuken's mysql package, or from official Static Data Export) to `./data/<static_data_schema_name>/`
 * Run `php ./bin/update_yaml.php --all`
-* Add corp API key (or keys) to `cfgapikeys` table. keyID goes to `keyID`, vCode goes to `vCode`
+* Add corp API key (or keys) to `cfgapikeys` table. keyID goes to `keyID`, vCode goes to `vCode`:
+  `INSERT INTO `cfgapikeys` VALUES (1,'<your-API-keyID>','<your-API-verification-code>');`
+You can add more keys if needed (just make sure to change the apiKeyID (first number in the query above) - 1 for the first corp, 2 for the second corp and so on.
 * Full corp API key works best, but the app will adjust the amount of visible information according to the rights it has been given.
-
-Afterwards you will be able to login as admin/admin
+* Afterwards you will be able to login as admin/admin
+* Once you were able to log in to LMeve, please delete the 'INSTALL' file in LMeve root directory
 password should be be changed in `Settings` as soon as possible.
 
 <h3>3. API Poller setup</h3>

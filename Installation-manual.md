@@ -41,7 +41,7 @@ You can download latest static data from Steve Ronuken's website: https://www.fu
 
 You can add more keys if needed (just make sure to change the apiKeyID (first number in the query above) - 1 for the first corp, 2 for the second corp and so on.
 * Full corp API key works best, but the app will adjust the amount of visible information according to the rights it has been given.
-* Afterwards you will be able to login as admin/admin
+* Afterwards you will be able to login using username **admin** and password **admin**
 * Once you were able to log in to LMeve, please delete the 'INSTALL' file in LMeve root directory
 password should be be changed in `Settings` as soon as possible.
 

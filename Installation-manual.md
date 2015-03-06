@@ -22,7 +22,6 @@ Alias /lmeve /opt/lmeve/wwwroot
 * Set up database credentials and db schemas
 * Set up a random new `$LM_SALT` value, save config.php
 * For multi-site deployment, make sure correct cookie path is set in $LM_COOKIEPATH, for single LMeve deployment you can leave the default
-* generate admin password by using `php ./bin/passwd.php`
 * Download current `Types` and `Icons` from EVE Online Toolkit page: http://community.eveonline.com/community/fansites/toolkit/
 * unpack all PNG files from `Types` to `./wwwroot/ccp_img/`
   * symlinks should work, too: `ln -s /opt/Types/ ccp_img`
@@ -37,7 +36,9 @@ You can download latest static data from Steve Ronuken's website: https://www.fu
 * Copy all YAML files (the yare included in Steve Ronuken's mysql package, or from official Static Data Export) to `./data/<static_data_schema_name>/`
 * Run `php ./bin/update_yaml.php --all`
 * Add corp API key (or keys) to `cfgapikeys` table. keyID goes to `keyID`, vCode goes to `vCode`:
-  `INSERT INTO `cfgapikeys` VALUES (1,'<your-API-keyID>','<your-API-verification-code>');`
+
+  `INSERT INTO cfgapikeys VALUES (1,'<your-API-keyID>','<your-API-verification-code>');`
+
 You can add more keys if needed (just make sure to change the apiKeyID (first number in the query above) - 1 for the first corp, 2 for the second corp and so on.
 * Full corp API key works best, but the app will adjust the amount of visible information according to the rights it has been given.
 * Afterwards you will be able to login as admin/admin

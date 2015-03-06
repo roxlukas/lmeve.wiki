@@ -43,7 +43,7 @@ You can add more keys if needed (just make sure to change the apiKeyID (first nu
 * Full corp API key works best, but the app will adjust the amount of visible information according to the rights it has been given.
 * Afterwards you will be able to login using username **admin** and password **admin**
 * Once you were able to log in to LMeve, please delete the 'INSTALL' file in LMeve root directory
-password should be be changed in `Settings` as soon as possible.
+* Remember to change password in `Settings` as soon as possible.
 
 <h3>3. API Poller setup</h3>
 

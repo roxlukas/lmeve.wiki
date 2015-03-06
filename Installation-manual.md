@@ -34,7 +34,7 @@ Alias /lmeve /opt/lmeve/wwwroot
 * Import latest static data dump (can be put in different db schema for clarity, for example you can import lmeve db to `lmeve` schema and static data in `sde_crius`. LMeve will always use SDE schema set in `$LM_EVEDB` variable in `config.php` file)
 You can download latest static data from Steve Ronuken's website: https://www.fuzzwork.co.uk/dump/
 * Copy all YAML files (the yare included in Steve Ronuken's mysql package, or from official Static Data Export) to `./data/<static_data_schema_name>/`
-* Run `php ./bin/update_yaml.php --all`
+* Run `php ./bin/update_yaml.php --all` **this can take 10-20 minutes due to slowness of the YAML library**
 * Add corp API key (or keys) to `cfgapikeys` table. keyID goes to `keyID`, vCode goes to `vCode`:
 
   `INSERT INTO cfgapikeys VALUES (1,'<your-API-keyID>','<your-API-verification-code>');`

@@ -33,7 +33,9 @@ Alias /lmeve /opt/lmeve/wwwroot
 * Import `./data/schema.sql` file to MySQL database before using LMeve. Remember to set the db config options first in `./config/config.php`
 * Import latest static data dump (can be put in different db schema for clarity, for example you can import lmeve db to `lmeve` schema and static data in `sde_crius`. LMeve will always use SDE schema set in `$LM_EVEDB` variable in `config.php` file)
 You can download latest static data from Steve Ronuken's website: https://www.fuzzwork.co.uk/dump/
-* Copy all YAML files (the yare included in Steve Ronuken's mysql package, or from official Static Data Export) to `./data/<static_data_schema_name>/`
+- unpack downloaded `tar.bz2` file
+- import the `.sql` file to your SDE schema (for example `sde_crius`)
+* Copy all YAML files (they are included in Steve Ronuken's mysql package, or from official Static Data Export) to `./data/<static_data_schema_name>/`
 * You need to supplement the SDE with data conatined in YAML files.
    * Run `php ./bin/update_yaml.php --all` **this can take 10-20 minutes due to slowness of the YAML library**
    * Alternatively you can download a pre-built SQL file with YAML data from https://pozniak.pl/lmevedbdump/ It must match the version of SDE you have imported. Import it into the static data database (the same where fuzzworks SQL file went into).

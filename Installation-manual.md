@@ -13,7 +13,7 @@ Alias /lmeve /opt/lmeve/wwwroot
 <Directory /opt/lmeve/wwwroot>
     Order allow,deny
     Allow from all
-    #uncomment the line below only for Apache 2.4; for Apache 2.2 leave it as it is
+    #uncomment the line below in Apache 2.4; for Apache 2.2 leave it as it is
     #Require all granted 
     Options FollowSymLinks
 </Directory>

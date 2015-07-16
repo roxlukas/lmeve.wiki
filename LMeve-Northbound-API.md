@@ -17,57 +17,57 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 `api.php?key=<API-KEY>&endpoint=MATERIALS&typeID=653&meLevel=10`
 
-`    [
-    {
-        "typeID": "34",
-        "typeName": "Tritanium",
-        "quantity": 74000,
-        "melevel": "10",
-        "consumed": "0"
-    },
-    {
-        "typeID": "35",
-        "typeName": "Pyerite",
-        "quantity": 8400,
-        "melevel": "10",
-        "consumed": "0"
-    },
-    {
-        "typeID": "36",
-        "typeName": "Mexallon",
-        "quantity": 3500,
-        "melevel": "10",
-        "consumed": "0"
-    },
-    {
-        "typeID": "37",
-        "typeName": "Isogen",
-        "quantity": 600,
-        "melevel": "10",
-        "consumed": "0"
-    },
-    {
-        "typeID": "38",
-        "typeName": "Nocxium",
-        "quantity": 120,
-        "melevel": "10",
-        "consumed": "0"
-    },
-    {
-        "typeID": "39",
-        "typeName": "Zydrine",
-        "quantity": 40,
-        "melevel": "10",
-        "consumed": "0"
-    },
-    {
-        "typeID": "40",
-        "typeName": "Megacyte",
-        "quantity": 5,
-        "melevel": "10",
-        "consumed": "0"
-    }
-    ]``
+`	[
+		{
+			"typeID": "34",
+			"typeName": "Tritanium",
+			"quantity": 74000,
+			"melevel": "10",
+			"consumed": "0"
+		},
+		{
+			"typeID": "35",
+			"typeName": "Pyerite",
+			"quantity": 8400,
+			"melevel": "10",
+			"consumed": "0"
+		},
+		{
+			"typeID": "36",
+			"typeName": "Mexallon",
+			"quantity": 3500,
+			"melevel": "10",
+			"consumed": "0"
+		},
+		{
+			"typeID": "37",
+			"typeName": "Isogen",
+			"quantity": 600,
+			"melevel": "10",
+			"consumed": "0"
+		},
+		{
+			"typeID": "38",
+			"typeName": "Nocxium",
+			"quantity": 120,
+			"melevel": "10",
+			"consumed": "0"
+		},
+		{
+			"typeID": "39",
+			"typeName": "Zydrine",
+			"quantity": 40,
+			"melevel": "10",
+			"consumed": "0"
+		},
+		{
+			"typeID": "40",
+			"typeName": "Megacyte",
+			"quantity": 5,
+			"melevel": "10",
+			"consumed": "0"
+		}
+	]`
 
 ### TASKS
 

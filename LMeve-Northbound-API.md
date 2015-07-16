@@ -17,7 +17,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 `api.php?key=<API-KEY>&endpoint=MATERIALS&typeID=653&meLevel=10`
 
-`[
+``[
     {
         "typeID": "34",
         "typeName": "Tritanium",
@@ -67,7 +67,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
         "melevel": "10",
         "consumed": "0"
     }
-]`
+]``
 
 ### TASKS
 
@@ -78,7 +78,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 `api.php?key=<API-KEY>&endpoint=TASKS&characterID=816121566`
 
-`[
+``[
     {
         "name": "Lukas Rox",
         "characterID": "816121566",
@@ -130,7 +130,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
         "jobsCompleted": "151",
         "runsCompleted": "1499"
     }
-]`
+]``
 
 ### INVTYPES
 
@@ -141,7 +141,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 `api.php?key=<API-KEY>&endpoint=INVTYPES&typeID=653`
 
-`{
+``{
     "typeID": "653",
     "groupID": "28",
     "typeName": "Wreathe",
@@ -492,7 +492,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
             "description": "Multiplier for jump fatigue distance"
         }
     ]
-}`
+}``
 
 ### INVGROUPS
 
@@ -504,7 +504,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 `api.php?key=<API-KEY>&endpoint=INVGROUPS&groupID=55`
 
-`[
+``[
     {
         "groupID": "55",
         "categoryID": "7",
@@ -519,7 +519,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
         "fittableNonSingleton": "0",
         "published": "1"
     }
-]`
+]``
 
 ### INVCATEGORIES
 
@@ -530,7 +530,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 `api.php?key=<API-KEY>&endpoint=INVCATEGORIES&categoryID=6`
 
-`[
+``[
     {
         "categoryID": "6",
         "categoryName": "Ship",
@@ -538,7 +538,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
         "iconID": null,
         "published": "1"
     }
-]`
+]``
 
 ### GRAPHICID
 
@@ -549,7 +549,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 `api.php?key=<API-KEY>&endpoint=GRAPHICID&typeID=653`
 
-`{
+``{
     "typeID": "653",
     "groupID": "28",
     "typeName": "Wreathe",
@@ -559,7 +559,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
     "sofFactionName": "minmatarbase",
     "sofHullName": "mi3_t1",
     "sofRaceName": "minmatar"
-}`
+}``
 
 ### ALLGRAPHICIDS
 
@@ -575,7 +575,7 @@ Obsolete endpoint - do not use
 
 `api.php?key=<API-KEY>&endpoint=GRAPHICIDS&groupID=25`
 
-`[
+``[
     {
         "typeID": "582",
         "groupID": "25",
@@ -609,7 +609,7 @@ Obsolete endpoint - do not use
         "sofHullName": "cf4_t1",
         "sofRaceName": "caldari"
     }
-]`
+]``
 
 ### MAPREGIONS
 
@@ -621,7 +621,7 @@ if no regionID is given, all regions from SDE will be shown
 
 `api.php?key=<API-KEY>&endpoint=MAPREGIONS&regionID=10000068`
 
-`[
+``[
     {
         "regionID": "10000068",
         "regionName": "Verge Vendor",
@@ -637,7 +637,7 @@ if no regionID is given, all regions from SDE will be shown
         "factionID": "500004",
         "radius": "2.2819598585679e+16"
     }
-]`
+]``
 
 ### MAPCONSTELLATIONS
 
@@ -650,7 +650,7 @@ if no regionID is given, all regions from SDE will be shown
 
 `api.php?key=<API-KEY>&endpoint=MAPCONSTELLATIONS&regionID=10000068`
 
-`[
+``[
     {
         "regionID": "10000068",
         "constellationID": "20000775",
@@ -747,7 +747,7 @@ if no regionID is given, all regions from SDE will be shown
         "factionID": "500004",
         "radius": "1.22455089349773e+16"
     }
-]`
+]``
 
 ### MAPSOLARSYSTEMS
 
@@ -760,7 +760,7 @@ if no regionID is given, all regions from SDE will be shown
 
 `api.php?key=<API-KEY>&endpoint=MAPSOLARSYSTEMS&constellationID =20000780`
 
-`[
+``[
     {
         "regionID": "10000068",
         "constellationID": "20000780",
@@ -929,7 +929,7 @@ if no regionID is given, all regions from SDE will be shown
         "sunTypeID": "3797",
         "securityClass": "B"
     }
-]`
+]``
 
 ### MAPSOLARSYSTEM
 
@@ -941,7 +941,7 @@ Show all in-space items in a solarystem with their x,y,z coordinates
 
 `api.php?key=<API-KEY>&endpoint=MAPSOLARSYSTEM&solarSystemID=30005334`
 
-`[
+``[
     {
         "itemID": "40337258",
         "typeID": "3797",
@@ -993,4 +993,4 @@ Show all in-space items in a solarystem with their x,y,z coordinates
         "celestialIndex": "2",
         "orbitIndex": null
     }
-]`
+]``

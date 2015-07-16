@@ -90,3 +90,15 @@ Obsolete endpoint - do not use
 `api.php?key=<API-KEY>&endpoint=GRAPHICIDS&groupID=25`
 
 `[{"typeID":"582","groupID":"25","typeName":"Bantam","graphicID":"38","description":"Caldari Frigate Bantam","graphicFile":"res:\/dx9\/model\/ship\/caldari\/Frigate\/CF1\/CF1_T1.red","sofFactionName":"caldaribase","sofHullName":"cf1_t1","sofRaceName":"caldari"},{"typeID":"583","groupID":"25","typeName":"Condor","graphicID":"39","description":"Caldari Frigate Condor","graphicFile":"res:\/dx9\/model\/ship\/caldari\/Frigate\/CF2\/CF2_T1.red","sofFactionName":"caldaribase","sofHullName":"cf2_t1","sofRaceName":"caldari"},{"typeID":"584","groupID":"25","typeName":"Griffin","graphicID":"40","description":"Caldari Frigate Griffin","graphicFile":"res:\/dx9\/model\/ship\/caldari\/Frigate\/CF4\/CF4_T1.red","sofFactionName":"caldaribase","sofHullName":"cf4_t1","sofRaceName":"caldari"}, ... ]`
+
+### MAPREGIONS
+
+* regionID (int) - optional, regionID to show
+
+if no regionID is given, all regions from SDE will be shown
+
+**Example output**
+
+`api.php?key=<API-KEY>&endpoint=MAPREGIONS&regionID=10000068`
+
+`[{"regionID":"10000068","regionName":"Verge Vendor","x":"-2.4249831284325e+17","y":"4.11701036114539e+16","z":"5.15574510559666e+16","xMin":"-2.58065601351461e+17","xMax":"-2.26931024335039e+17","yMin":"3.15825336093158e+16","yMax":"5.0757673613592e+16","zMin":"-6.5212930160258e+16","zMax":"-3.79019719516752e+16","factionID":"500004","radius":"2.2819598585679e+16"}]`

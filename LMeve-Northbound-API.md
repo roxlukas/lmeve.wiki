@@ -17,7 +17,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 `api.php?key=<API-KEY>&endpoint=MATERIALS&typeID=653&meLevel=10`
 
-``[
+`    [
     {
         "typeID": "34",
         "typeName": "Tritanium",
@@ -67,7 +67,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
         "melevel": "10",
         "consumed": "0"
     }
-]``
+    ]``
 
 ### TASKS
 

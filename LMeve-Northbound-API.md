@@ -8,7 +8,13 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 ## ENPOINT can be one of the following:
 
+
+
 ### MATERIALS
+
+SDE endpoint.
+Shows materials required to build a specific item at specific ME level.
+
 * key (string) - mandatory, LMeve Northbound API Key
 * typeID (int) - mandatory, typeID of the item
 * meLevel (int) - optional, ME level (0-10)
@@ -70,6 +76,9 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 	]
 
 ### TASKS
+
+LMeve specific endpoint.
+Shows industrial tasks assigned to a specific character and their progress completion.
 
 * key (string) - mandatory, LMeve Northbound API Key
 * characterID (int) - optional, characterID of the character whose tasks we want to view
@@ -133,6 +142,9 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 	]
 
 ### INVTYPES
+
+SDE endpoint.
+Shows item data from invTypes, traits and DOGMA
 
 * key (string) - mandatory, LMeve Northbound API Key
 * typeID (int) - mandatory, typeID of the item
@@ -496,6 +508,9 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 ### INVGROUPS
 
+SDE endpoint.
+Shows data from invGroups table.
+
 * key (string) - mandatory, LMeve Northbound API Key
 * groupID (int) - optional, groupID to show
 * categoryID (int) - optional, categoryID to show
@@ -523,6 +538,9 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 ### INVCATEGORIES
 
+SDE endpoint.
+Shows data from invCategories table.
+
 * key (string) - mandatory, LMeve Northbound API Key
 * categoryID (int) - optional, categoryID to show
 
@@ -541,6 +559,9 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 	]
 
 ### GRAPHICID
+
+SDE endpoint.
+Shows data related to ship DNA and graphicIDs.
 
 * key (string) - mandatory, LMeve Northbound API Key
 * typeID (int) - mandatory, typeID of the item
@@ -566,6 +587,9 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 Obsolete endpoint - do not use
 
 ### GRAPHICIDS
+
+SDE endpoint.
+Shows data related to ship DNA and graphicIDs.
 
 * key (string) - mandatory, LMeve Northbound API Key
 * groupID (int) - optional, groupID to show
@@ -613,6 +637,10 @@ Obsolete endpoint - do not use
 
 ### MAPREGIONS
 
+SDE endpoint.
+Shows region data from mapRegions table.
+
+* key (string) - mandatory, LMeve Northbound API Key
 * regionID (int) - optional, regionID to show
 
 if no regionID is given, all regions from SDE will be shown
@@ -641,10 +669,14 @@ if no regionID is given, all regions from SDE will be shown
 
 ### MAPCONSTELLATIONS
 
+SDE endpoint.
+Shows constellation data from mapConstellations table.
+
+* key (string) - mandatory, LMeve Northbound API Key
 * regionID (int) - regionID to show
 * constellationID (int) - constellationID to show
 
-**Notice** At least one of the above must be specified
+**Notice** At least one of regionID and constellationID must be specified
 
 **Example output**
 
@@ -751,10 +783,14 @@ if no regionID is given, all regions from SDE will be shown
 
 ### MAPSOLARSYSTEMS
 
+SDE endpoint.
+Shows solar system data from mapSolarsystems table.
+
+* key (string) - mandatory, LMeve Northbound API Key
 * regionID (int) - regionID to show
 * constellationID (int) - constellationID to show
 
-**Notice** At least one of the above must be specified
+**Notice** At least one of regionIS and constellationID must be specified
 
 **Example output**
 
@@ -933,8 +969,10 @@ if no regionID is given, all regions from SDE will be shown
 
 ### MAPSOLARSYSTEM
 
-Show all in-space items in a solarystem with their x,y,z coordinates
+SDE endpoint.
+Show all in-space items in a solar system along with their x,y,z coordinates (from mapDenormalize table).
 
+* key (string) - mandatory, LMeve Northbound API Key
 * solarSystemID (int) - mandatory, solarSystemID to show
 
 **Example output**
@@ -997,8 +1035,10 @@ Show all in-space items in a solarystem with their x,y,z coordinates
 
 ### MAPLOCATION
 
-Show a specific in-space location with it's x,y,z coordinates
+SDE endpoint.
+Shows a specific in-space location with it's x,y,z coordinates (from mapDenormalize table).
 
+* key (string) - mandatory, LMeve Northbound API Key
 * itemID (int) - mandatory, itemID to show
 
 **Example output**

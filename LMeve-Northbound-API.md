@@ -8,11 +8,10 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 ## ENPOINT can be one of the following:
 
-
-
 ### MATERIALS
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows materials required to build a specific item at specific ME level.
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -77,7 +76,8 @@ Shows materials required to build a specific item at specific ME level.
 
 ### TASKS
 
-LMeve specific endpoint.
+_LMeve specific endpoint._
+
 Shows industrial tasks assigned to a specific character and their progress completion.
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -143,7 +143,8 @@ Shows industrial tasks assigned to a specific character and their progress compl
 
 ### INVTYPES
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows item data from invTypes, traits and DOGMA
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -508,7 +509,8 @@ Shows item data from invTypes, traits and DOGMA
 
 ### INVGROUPS
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows data from invGroups table.
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -538,7 +540,8 @@ Shows data from invGroups table.
 
 ### INVCATEGORIES
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows data from invCategories table.
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -560,7 +563,8 @@ Shows data from invCategories table.
 
 ### GRAPHICID
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows data related to ship DNA and graphicIDs.
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -588,7 +592,8 @@ Obsolete endpoint - do not use
 
 ### GRAPHICIDS
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows data related to ship DNA and graphicIDs.
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -637,7 +642,8 @@ Shows data related to ship DNA and graphicIDs.
 
 ### MAPREGIONS
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows region data from mapRegions table.
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -669,7 +675,8 @@ if no regionID is given, all regions from SDE will be shown
 
 ### MAPCONSTELLATIONS
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows constellation data from mapConstellations table.
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -783,7 +790,8 @@ Shows constellation data from mapConstellations table.
 
 ### MAPSOLARSYSTEMS
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows solar system data from mapSolarsystems table.
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -969,7 +977,8 @@ Shows solar system data from mapSolarsystems table.
 
 ### MAPSOLARSYSTEM
 
-SDE endpoint.
+_SDE endpoint._
+
 Show all in-space items in a solar system along with their x,y,z coordinates (from mapDenormalize table).
 
 * key (string) - mandatory, LMeve Northbound API Key
@@ -1035,7 +1044,8 @@ Show all in-space items in a solar system along with their x,y,z coordinates (fr
 
 ### MAPLOCATION
 
-SDE endpoint.
+_SDE endpoint._
+
 Shows a specific in-space location with it's x,y,z coordinates (from mapDenormalize table).
 
 * key (string) - mandatory, LMeve Northbound API Key

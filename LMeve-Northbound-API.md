@@ -994,3 +994,34 @@ Show all in-space items in a solarystem with their x,y,z coordinates
 			"orbitIndex": null
 		}
 	]
+
+### MAPLOCATION
+
+Show a specific in-space location with it's x,y,z coordinates
+
+* itemID (int) - mandatory, itemID to show
+
+**Example output**
+
+`api.php?key=<API_KEY>&endpoint=MAPLOCATION&itemID=40337084`
+
+    [
+        {
+            "itemID":"40337084",
+            "typeID":"15",
+            "groupID":"9",
+            "solarSystemID":"30005330",
+            "constellationID":"20000780",
+            "regionID":"10000068",
+            "orbitID":"40337083",
+            "x":"159445524480",
+            "y":"-16152207360",
+            "z":"-170824458240",
+            "radius":"1",
+            "itemName":"Arraron III - Asteroid Belt 1",
+            "security":"0.471987",
+            "celestialIndex":"3",
+            "orbitIndex":"1"
+        }
+    ]
+

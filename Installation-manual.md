@@ -24,7 +24,7 @@ Alias /lmeve /opt/lmeve/wwwroot
 * Set up a random new `$LM_SALT` value, save config.php
 * For multi-site deployment, make sure correct cookie path is set in $LM_COOKIEPATH, for single LMeve deployment you can leave the default
 * Download current `Types` and `Icons` from EVE Online Toolkit page: http://community.eveonline.com/community/fansites/toolkit/
-  //Note: you can now skip downloading types.zip. If you do, LMeve will use icons from CCP CDN Image Server //
+  _Note: you can now skip downloading types.zip. If you do, LMeve will use icons from CCP CDN Image Server_
 * unpack all PNG files from `Types` to `./wwwroot/ccp_img/` (THIS STEP IS OPTIONAL)
   * symlinks should work, too: `ln -s /opt/Types/ ccp_img` (THIS STEP IS OPTIONAL) 
 * unpack all PNG files from `Icons/items` to `./wwwroot/ccp_icons/`

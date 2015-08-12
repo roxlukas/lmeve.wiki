@@ -29,3 +29,36 @@ Errors will be in one of the log files under `lmeve/var` directory:
 error.txt - database errors (SQL errors)
 poller.txt - poller errors, etc.
 access.txt - bad logons
+
+## Does the inventory only pull in and display minerals?
+
+"Inventory" is a little misleading. I will rename it to "Stock" in the following release. It's function is to monitor the amounts of specific ingredients, or half-products, so people responsible for logistics know what to bring from Jita ;-)
+
+## What do the colors mean in "Inventory" and "Buy Calculator"?
+
+Ranges are percentage based. green (0-100%) yellow = (100%-200%), red 200%. Percentage of what you ask?
+Percentage of the value you set in DATABASE module. 
+
+Go to Database, look for mineral, advanced material or anything else, and look at top right corner:
+
+**Fetch Prices: [x] Show in Buy Calc: [_] Track: [x] Stock: [1000]**
+
+Stock is the amount the percentage ranges are based on, Track - means show in Inventory ("Stock")
+
+## What prices are used by "Buy Calculator"?
+
+"Buy Calculator" always uses current Jita (or other market hub set in Settings) Highest Buy price
+
+You need to enable two things in Database to display a typeID in Buy Calc:
+
+**Fetch Prices: [x] Show in Buy Calc: [x] Track: [_] Stock: [_]**
+
+Of course you can mix all the above settings to both display in Buy Calc and in Inventory ("Stock")
+
+## I can't get poller to work, can I test it manually?
+
+Yes, open command line (ssh to linux box or cmd on windows), go to `lmeve/bin/` directory
+
+run: `php poller.php`
+
+It should output some diagnostic messages regarding API key currently accessed.

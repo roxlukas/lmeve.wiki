@@ -1,5 +1,13 @@
 # Frequently Asked Questions
 
+## How to reset admin password?
+
+1. create empty INSTALL file in main lmeve idrectory (i.e. in the same directory where subdirectories like include, wwwroot etc. exist)
+1. using phpmyadmin delete all accounts in 'lmusers' table:
+  DELETE FROM lmusers;
+1. Open web browser, try to login to LMeve as admin/admin
+1. remove INSTALL file from lmeve main directory
+
 ## How to remove Aideron Technologies logo?
 
 LMeve is skinnable using custom CSS files.

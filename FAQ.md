@@ -1,12 +1,12 @@
 # Frequently Asked Questions
 
-[[How to reset admin password?|FAQ#how-to-reset-admin-password]]
-[[How to remove Aideron Technologies logo?|FAQ#how-to-remove-aideron-technologies-logo]]
-[[Where are error logs?|FAQ#where-are-error-logs]]
-[[Does the inventory only pull in and display minerals?|FAQ#does-the-inventory-only-pull-in-and-display-minerals]]
-[[What do the color dots mean in "Inventory" and "Buy Calculator"?|FAQ#what-do-the-color-dots-mean-in-inventory-and-buy-calculator]]
-[[What prices are used by "Buy Calculator"?|FAQ#what-prices-are-used-by-buy-calculator]]
-[[I can't get poller to work, can I test it manually?|FAQ#i-cant-get-poller-to-work-can-i-test-it-manually]]
+1. [[How to reset admin password?|FAQ#how-to-reset-admin-password]]
+1. [[How to remove Aideron Technologies logo?|FAQ#how-to-remove-aideron-technologies-logo]]
+1. [[Where are error logs?|FAQ#where-are-error-logs]]
+1. [[Does the inventory only pull in and display minerals?|FAQ#does-the-inventory-only-pull-in-and-display-minerals]]
+1. [[What do the color dots mean in "Inventory" and "Buy Calculator"?|FAQ#what-do-the-color-dots-mean-in-inventory-and-buy-calculator]]
+1. [[What prices are used by "Buy Calculator"?|FAQ#what-prices-are-used-by-buy-calculator]]
+1. [[I can't get poller to work, can I test it manually?|FAQ#i-cant-get-poller-to-work-can-i-test-it-manually]]
 
 ## How to reset admin password?
 

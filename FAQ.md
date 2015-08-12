@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+[How to reset admin password?|FAQ#how-to-reset-admin-password]
+
 ## How to reset admin password?
 
 1. create empty INSTALL file in main lmeve idrectory (i.e. in the same directory where subdirectories like include, wwwroot etc. exist)

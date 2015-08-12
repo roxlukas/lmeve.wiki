@@ -21,3 +21,11 @@ The **Aideron Technologies** logo is part of the default skin - hence it shows o
 Skin files are in `/wwwroot/css` directory
 
 **Please feel free to create custom skins for your corporation (use any of the existing ones as reference).**
+
+## Where are error logs?
+
+Errors will be in one of the log files under `lmeve/var` directory:
+
+error.txt - database errors (SQL errors)
+poller.txt - poller errors, etc.
+access.txt - bad logons

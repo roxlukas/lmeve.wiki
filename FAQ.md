@@ -34,7 +34,7 @@ access.txt - bad logons
 
 "Inventory" is a little misleading. I will rename it to "Stock" in the following release. It's function is to monitor the amounts of specific ingredients, or half-products, so people responsible for logistics know what to bring from Jita ;-)
 
-## What do the colors mean in "Inventory" and "Buy Calculator"?
+## What do the color dots mean in "Inventory" and "Buy Calculator"?
 
 Ranges are percentage based. green (0-100%) yellow = (100%-200%), red 200%. Percentage of what you ask?
 Percentage of the value you set in DATABASE module. 

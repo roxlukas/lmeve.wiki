@@ -1,4 +1,4 @@
-# Frquently Asked Questions
+# Frequently Asked Questions
 
 ## How to remove Aideron Technologies logo?
 

@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-[How to reset admin password?|FAQ#how-to-reset-admin-password]
+[[How to reset admin password?|FAQ#how-to-reset-admin-password]]
 
 ## How to reset admin password?
 

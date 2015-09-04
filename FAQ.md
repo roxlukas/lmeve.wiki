@@ -39,9 +39,11 @@ error.txt - database errors (SQL errors)
 poller.txt - poller errors, etc.
 access.txt - bad logons
 
-## Does the inventory only pull in and display minerals?
+## Does the Stock only pull in and display minerals?
 
-"Inventory" was a little misleading. I have renamed it to "Stock" in a recent release. It's function is to monitor the amounts of specific ingredients, or half-products, so people responsible for logistics know what to bring from Jita ;-)
+Stock's function is to monitor the amounts of specific ingredients, or half-products, so people responsible for logistics know what to bring from Jita ;-)
+
+You can set up items to show up in Stock on their Database page. Have a look at top right corner of the item's page, check "Track" and optionally set "Amount" field.
 
 ## What do the color dots mean in "Inventory" and "Buy Calculator"?
 

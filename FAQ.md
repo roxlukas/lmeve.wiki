@@ -7,7 +7,7 @@
 1. [[What do the color dots mean in "Inventory" and "Buy Calculator"?|FAQ#what-do-the-color-dots-mean-in-inventory-and-buy-calculator]]
 1. [[What prices are used by "Buy Calculator"?|FAQ#what-prices-are-used-by-buy-calculator]]
 1. [[I can't get poller to work, can I test it manually?|FAQ#i-cant-get-poller-to-work-can-i-test-it-manually]]
-1. How to use LMeve and Evernus together?
+1. [[How to use LMeve and Evernus together?|FAQ#how-to-use-lmeve-and-evernus-together]]
 
 ## How to reset admin password?
 

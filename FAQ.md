@@ -7,6 +7,7 @@
 1. [[What do the color dots mean in "Inventory" and "Buy Calculator"?|FAQ#what-do-the-color-dots-mean-in-inventory-and-buy-calculator]]
 1. [[What prices are used by "Buy Calculator"?|FAQ#what-prices-are-used-by-buy-calculator]]
 1. [[I can't get poller to work, can I test it manually?|FAQ#i-cant-get-poller-to-work-can-i-test-it-manually]]
+1. How to use LMeve and Evernus together?
 
 ## How to reset admin password?
 
@@ -70,3 +71,16 @@ Yes, open command line (ssh to linux box or cmd on windows), go to `lmeve/bin/` 
 run: `php poller.php`
 
 It should output some diagnostic messages regarding API key currently accessed.
+
+## How to use LMeve and Evernus together?
+
+If you use both LMeve and Evernus, it is possible to link those two apps to work together. If you do so, Evernus will display your production tasks, without the need to log in to LMeve.
+
+For LMeve and Evernus to talk to each other you need an LMeve Northbound API key. To obtain it, log in to LMeve, go to **Settings** -> **LMeve Northbound API** -> **Create Key**
+
+Now in Evernus go to **File** -> **Settings** -> **LMeve**
+
+in **Address** input the same URL you use to access your instance of LMeve, for example: https://www.corporation.com/lmeve/
+then paste the key generated in LMeve into the **Key** field
+
+**Save**, go to LMeve tab and click "**Synchronize**"

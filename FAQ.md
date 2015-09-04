@@ -41,7 +41,7 @@ access.txt - bad logons
 
 ## Does the inventory only pull in and display minerals?
 
-"Inventory" is a little misleading. I will rename it to "Stock" in the following release. It's function is to monitor the amounts of specific ingredients, or half-products, so people responsible for logistics know what to bring from Jita ;-)
+"Inventory" was a little misleading. I have renamed it to "Stock" in a recent release. It's function is to monitor the amounts of specific ingredients, or half-products, so people responsible for logistics know what to bring from Jita ;-)
 
 ## What do the color dots mean in "Inventory" and "Buy Calculator"?
 

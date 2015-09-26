@@ -44,15 +44,11 @@ You can download latest static data from Steve Ronuken's website: https://www.fu
    * Run `php ./bin/update_yaml.php --all` 
 * YAML loading method 2
    * Alternatively you can download a pre-built SQL file with YAML data from https://pozniak.pl/lmevedbdump/ It must match the version of SDE you have imported. Import it into the static data database (the same where fuzzworks SQL file went into).
-* Add corp API key (or keys) to `cfgapikeys` table. keyID goes to `keyID`, vCode goes to `vCode`:
-
-  `INSERT INTO cfgapikeys VALUES (1,'<your-API-keyID>','<your-API-verification-code>');`
-
-You can add more keys if needed (just make sure to change the apiKeyID (first number in the query above) - 1 for the first corp, 2 for the second corp and so on.
-* Full corp API key works best, but the app will adjust the amount of visible information according to the rights it has been given.
 * Afterwards you will be able to login using username **admin** and password **admin**
+* Remember to change admin password in `Settings` as soon as possible.
 * Once you were able to log in to LMeve, please delete the 'INSTALL' file in LMeve root directory
-* Remember to change password in `Settings` as soon as possible.
+* Add corp API key in `Settings` -> `EVE API Keys`
+* Full corp API key works best, but the app will adjust the amount of visible information according to the rights it has been given.
 
 <h3>3. API Poller setup</h3>
 

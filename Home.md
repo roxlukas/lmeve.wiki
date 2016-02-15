@@ -1,7 +1,5 @@
 # Welcome to the LMeve wiki!
 
-# This project is halted - if you wish to continue the development, please fork it and keep the copyright notices.
-
 This project was started at the request of Aideron Technologies CEO in 2013. This software is basically an advanced prototype.
 Code beauty was not a priority, moreover this is not in objective PHP, just plain-old structural PHP.
 I had plans to refactor entire project into CodeIgniter framework, but this plan is currently on hold.

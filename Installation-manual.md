@@ -43,8 +43,10 @@ You can download latest static data from Steve Ronuken's website: https://www.fu
 * You need to supplement the SDE with data conatined in YAML files.
 * YAML loading method 1
    * Copy all YAML files (they are included in Steve Ronuken's mysql package, or from official Static Data Export) to `./data/<static_data_schema_name>/`
-   * Run `cd bin`
-     `php update_yaml.php --all` 
+   * Run ```
+cd bin
+php update_yaml.php --all
+```
 * YAML loading method 2
    * Alternatively you can download a pre-built SQL file with YAML data from https://pozniak.pl/lmevedbdump/ It must match the version of SDE you have imported. Import it into the static data database (the same where fuzzworks SQL file went into).
 * Afterwards you will be able to login using username **admin** and password **admin**

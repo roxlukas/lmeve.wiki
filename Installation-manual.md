@@ -43,7 +43,7 @@ You can download latest static data from Steve Ronuken's website: https://www.fu
 * ~~You need to supplement the SDE with data conatined in YAML files.~~
 * ~~YAML loading method 1~~
    * ~~Copy all YAML files (they are included in Steve Ronuken's mysql package, or from official Static Data Export) to `./data/<static_data_schema_name>/`~~
-   * ~~Run ~~
+   * ~~Run~~
 ```
 cd bin
 php update_yaml.php --all

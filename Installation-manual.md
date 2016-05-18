@@ -8,7 +8,7 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 
 For Debian/Ubuntu:
 
-  `sudo apt-get install php5 mysql-server php5-mysql apache2 libapache2-mod-php5 php5-cli`
+  `sudo apt-get install php5 mysql-server php5-mysql php-pear apache2 libapache2-mod-php5 php5-cli libyaml-dev`
 
 Install YAML PECL library for PHP
 

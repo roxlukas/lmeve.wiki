@@ -6,6 +6,16 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 
 <h3>1. Initial setup</h3>
 
+For Debian/Ubuntu:
+
+  sudo apt-get install php5 mysql-server php5-mysql apache2 libapache2-mod-php5 php5-cli
+
+Install YAML PECL library for PHP
+
+  pecl install yaml
+
+Configure Apache2
+
 `index.php` and the website itself is in `./wwwroot/` directory. If you can set up your webserver root to this directory, please do so.
 
 *Example:*

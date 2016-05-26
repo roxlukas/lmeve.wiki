@@ -30,6 +30,20 @@ LMeve is an EVE Online Corporation tracker. It uses Corporation API key to downl
 * Go to "Characters", click "Link Characters using API KEY". Click the link provided there to generate a pre-defined API KEY. Enter the API KEY in the form and press "OK". Alternatively you can ask someone with enough rights (directors are a good call) to connect your login with your in-game toons
 * Check of your characters show under Characters tab.
 
+### Tasks
+
+Tasks are specific industry action (manufacturing, invention, copying, research, etc) of specific item assigned to a specific character. They help coordinating big industry operation when you want to divide tasks between multiple members. Administrator assigns tasks with specific quantities, so corp does not overproduce intermediate products such as blueprint copies for invention or advanced mats.
+
+Tasks are tracked over a month long cycle, starting on 1st of a month until the last day of month.
+
+Tasks are normally recurring every month (starting at 0% completion), but they can be set as "one time". Such tasks will only appear in the month they were assigned, and will not appear in the following months.
+
+Tasks can be assigned by a person with "Edit Tasks" right (by default Administrator and Officer roles have this right).
+
+Tasks can only be completed by the character they were assigned to. Even if a player has multiple alts, work done by alts wont count toward task completion. Each character has their own tasks.
+
+LMeve can and will track all industry actions done by corp members, but they will be under a) statistics b) character page and not under Tasks. Tasks are reserved for activities ordered by the corp to its members.
+
 ### Tracking Industry
 
 * Your pay is shown on Timesheet tab. Your characters will always show on top of the table

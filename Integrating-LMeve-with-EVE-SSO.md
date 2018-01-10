@@ -1,10 +1,12 @@
+# SSO Setup Guide
+
 I have mentioned a few times already that LMeve can benefit from EVE SSO, but some players were not sure how to set it up. Don't worry! I've got you covered! Here's a quick guide.
 
 * First off, go to https://developers.eveonline.com/ and log in with your EVE Online credentials.
 * Secondly, click **"Create new application"**
 * Fill in the form. **Application Name** can be for example **"LMeve - <your corporation name here>"**
 * Choose **"Authentication & API Access"**
-* Add the correct **Scopes ** (scope list is below, also available in LMeve GUI under Settings -> ESI Tokens
+* Add the correct **Scopes** for ESI to work (scope list is below, also available in LMeve GUI under Settings -> ESI Tokens
 * Now make sure to fill in * Callback URL field correctly. If your LMeve address is https://myhostname.com/lmeve/, then the correct callback will be https://myhostname.com/lmeve/ssologin.php
 * Save the changes.
 
@@ -15,22 +17,22 @@ Once the application has been created, open it again by clicking the "View appli
 
 they will be required to complete setup on the LMeve side.
 
-Log in to your web server host, open up config/config.php in your LMeve directory.
-Find these variables, enter your callback URL and the values written down in previous step:
+Log in to your web server host, open up `config/config.php` in your LMeve directory.
+Find these variables, enter your **callback URL** and the values written down in previous step:
 
     //use EVE SSO - see https://wiki.eveonline.com/en/wiki/EVE_SSO_Documentation
     $SSOENABLED=TRUE; 
     $SSO_REDIRECT_URL='https://myhostname.com/ssologin.php';
-    $SSO_CLIENT_ID='sso_client_id';
-    $SSO_CLIENT_SECRET='sso_client_secret';
+    $SSO_CLIENT_ID='<Put your Client ID here>';
+    $SSO_CLIENT_SECRET='<Put your Secret Key here>';
     //Auth server can be either login.eveonline.com for Tranquility, or sisilogin.testeveonline.com when trying to use     Sisi.
     $SSO_AUTH_SERVER='login.testeveonline.com';
 
-Make sure characters are connected to LMeve usernames. This is crucial for the SSO to work!
-Go to "Characters" module in LMeve and check if your characters are there.
-Now you are ready to use EVE SSO to login to your LMeve instance!
+To allow players to login to LMeve using SSO, please make sure characters are connected to LMeve usernames.
 
-# Required Scope list
+Go to **"Characters"** module in LMeve and check if your characters are connected there. 
+
+# Required Scope List
 
 * corporationAssetsRead
 * corporationContactsRead

@@ -18,13 +18,13 @@ they will be required to complete setup on the LMeve side.
 Log in to your web server host, open up config/config.php in your LMeve directory.
 Find these variables, enter your callback URL and the values written down in previous step:
 
-`//use EVE SSO - see https://wiki.eveonline.com/en/wiki/EVE_SSO_Documentation`
-`$SSOENABLED=TRUE; `
-`$SSO_REDIRECT_URL='https://myhostname.com/ssologin.php';`
-`$SSO_CLIENT_ID='sso_client_id';`
-`$SSO_CLIENT_SECRET='sso_client_secret';`
-`//Auth server can be either login.eveonline.com for Tranquility, or sisilogin.testeveonline.com when trying to use Sisi.`
-`$SSO_AUTH_SERVER='login.testeveonline.com';`
+    //use EVE SSO - see https://wiki.eveonline.com/en/wiki/EVE_SSO_Documentation
+    $SSOENABLED=TRUE; 
+    $SSO_REDIRECT_URL='https://myhostname.com/ssologin.php';
+    $SSO_CLIENT_ID='sso_client_id';
+    $SSO_CLIENT_SECRET='sso_client_secret';
+    //Auth server can be either login.eveonline.com for Tranquility, or sisilogin.testeveonline.com when trying to use     Sisi.
+    $SSO_AUTH_SERVER='login.testeveonline.com';
 
 Make sure characters are connected to LMeve usernames. This is crucial for the SSO to work!
 Go to "Characters" module in LMeve and check if your characters are there.

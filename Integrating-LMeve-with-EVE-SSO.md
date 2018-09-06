@@ -2,7 +2,7 @@
 
 I have mentioned a few times already that LMeve can benefit from EVE SSO, but some players were not sure how to set it up. Don't worry! I've got you covered! Here's a quick guide.
 
-**THIS IS INTEGRATION IS REQUIRED FOR ESI TO WORK**
+**IMPORTANT: THIS INTEGRATION IS REQUIRED FOR ESI TO WORK**
 
 * First off, go to https://developers.eveonline.com/ and log in with your EVE Online credentials.
 * Secondly, click **"Create new application"**

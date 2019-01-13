@@ -8,6 +8,12 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 
 For Debian/Ubuntu:
 
+**WARNING:** MySQL 5.7 or later has different GROUP BY behaviour - LMeve requires a workaround to work properly until SQL queries are refactored - more details about the workaround are here:
+
+  https://www.sitepoint.com/quick-tip-how-to-permanently-change-sql-mode-in-mysql/
+
+Please make sure to apply the workaround above BEFORE installing LMeve.
+
   `sudo apt-get install php5 mysql-server php5-mysql php-pear apache2 libapache2-mod-php5 php5-cli libyaml-dev`
 
 Install YAML PECL library for PHP
@@ -62,7 +68,14 @@ $LM_EVEDB='lmeve_sde';
 * Import latest static data dump (can be put in different db schema for clarity, for example you can import lmeve db to `lmeve` schema and static data in `sde_crius`. LMeve will always use SDE schema set in `$LM_EVEDB` variable in `config.php` file)
 You can download latest static data from Steve Ronuken's website: https://www.fuzzwork.co.uk/dump/
   - unpack downloaded `tar.bz2` file: `tar -xjf mysql-latest.tar.bz2`
-  - import the `.sql` file to your SDE schema (for example `sde_crius`)
+  - import the `.sql` file to your SDE schema (for example `sde_crius`):
+
+```
+mysql -u username -p
+CREATE DATABASE sde_crius;
+USE sde_crius;
+\. mysql-crius.sql
+```
 
 * ~~You need to supplement the SDE with data conatined in YAML files.~~
 * ~~YAML loading method 1~~

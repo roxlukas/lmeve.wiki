@@ -31,8 +31,8 @@ Assuming LMeve is going to be installed under '/opt/lmeve'
 ```
 cd /opt
 sudo wget https://github.com/roxlukas/lmeve/archive/master.zip
-unzip master.zip
-mv lmeve-master/ lmeve/
+sudo unzip master.zip
+sudo mv lmeve-master/ lmeve/
 ```
 
 * Configure Apache2

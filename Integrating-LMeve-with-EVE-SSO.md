@@ -7,7 +7,7 @@ I have mentioned a few times already that LMeve can benefit from EVE SSO, but so
 
 * First off, go to https://developers.eveonline.com/ and log in with your EVE Online credentials.
 * Secondly, click **"Create new application"**
-* Fill in the form. **Application Name** can be for example **"LMeve - <your corporation name here>"**
+* Fill in the form. **Application Name** can be for example **"LMeve - your corporation name here"**
 * Choose **"Authentication & API Access"**
 * Add the correct **Scopes** for ESI to work (scope list is below, also available in LMeve GUI under Settings -> ESI Tokens
 * Now make sure to fill in * Callback URL field correctly. If your LMeve address is https://myhostname.com/lmeve/, then the correct callback will be https://myhostname.com/lmeve/ssologin.php

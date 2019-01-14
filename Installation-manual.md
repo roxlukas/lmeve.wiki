@@ -129,8 +129,8 @@ USE sde_crius;
 * On first login LMeve will adjust all database tables if it needs to - it can take some time
 * Remember to change admin password in `Settings` as soon as possible.
 * Once you were able to log in to LMeve, please delete the 'INSTALL' file in LMeve root directory
-* Add corp API key in `Settings` -> `EVE API Keys`
-* Full corp API key works best, but the app will adjust the amount of visible information according to the rights it has been given.
+* Now follow the [Integrating LMeve with EVE SSO](https://github.com/roxlukas/lmeve/wiki/Integrating-LMeve-with-EVE-SSO) procedure (it is now mandatory; used to be optional before introduction of ESI)
+* Now add corp API key in `Settings` -> `ESI API Keys`
 
 <h3>3. API Poller setup</h3>
 

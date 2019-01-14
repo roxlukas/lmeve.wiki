@@ -21,8 +21,11 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
   remember to activate yaml.so in active configuration:
 
   `vi /etc/php/7.2/mods-available/yaml.ini`
+
   `extension=yaml.so`
+
   save file
+
   `phpenmod -v 7.2 yaml`
 
 * **WARNING:** MySQL 5.7 or later has different GROUP BY behaviour - LMeve requires a workaround to work properly until SQL queries are refactored - more details about the workaround are here:

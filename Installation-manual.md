@@ -24,9 +24,9 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
   
   Please make sure to apply the workaround above BEFORE installing LMeve.
 
-* Downloading LMEve
+* Downloading LMeve and CCP dependencies
 
-Assuming LMeve is going to be installed under '/opt/lmeve'
+  Assuming LMeve is going to be installed under '/opt/lmeve'
 
 ```
 cd /opt
@@ -34,10 +34,16 @@ sudo wget https://github.com/roxlukas/lmeve/archive/master.zip
 sudo unzip master.zip
 sudo mv lmeve-master/ lmeve/
 ```
+* Download current `Icons` from EVE Online Toolkit page: https://developers.eveonline.com/resource/resources
+* unpack all PNG files from `Icons/items` to `./wwwroot/ccp_icons/`
+  * symlinks will work, too: ` ln -s /opt/Icons/items/ /opt/lmeve/wwwroot/ccp_icons`
+* Optionally: unpack all PNG files from `Types` to `./wwwroot/ccp_img/` (OPTIONAL)
+  _**Note:** you can now skip downloading types.zip. If you do, LMeve will use icons from CCP CDN Image Server_
+  * symlinks should work, too: `ln -s /opt/Types/ /opt/lmeve/wwwroot/ccp_img` (OPTIONAL) 
 
 * Configure Apache2
 
-`index.php` and the website itself is in `./wwwroot/` directory. If you can set up your webserver root to this directory, please do so.
+`index.php` and the website itself is in `lmeve/wwwroot/` directory. If you can set up your webserver root to this directory, please do so.
 
 *Example:*
 
@@ -52,7 +58,7 @@ Alias /lmeve /opt/lmeve/wwwroot
 </Directory>
 ```
 
-* Go to `./config/ directory`, copy `config-dist.php` to `config.php`
+* Go to `lmeve/config/ directory`, copy `config-dist.php` to `config.php`
 * Set up database credentials and db schemas
 ```
 //database settings
@@ -66,16 +72,10 @@ $LM_EVEDB='lmeve_sde';
 ```
 * Set up a random new `$LM_SALT` value, save config.php
 * For multi-site deployment, make sure correct cookie path is set in $LM_COOKIEPATH, for single LMeve deployment you can leave the default
-* Download current `Icons` from EVE Online Toolkit page: https://developers.eveonline.com/resource/resources
-* unpack all PNG files from `Icons/items` to `./wwwroot/ccp_icons/`
-  * symlinks will work, too: ` ln -s /opt/Icons/items/ /opt/lmeve/wwwroot/ccp_icons`
-* Optionally: unpack all PNG files from `Types` to `./wwwroot/ccp_img/` (OPTIONAL)
-  _**Note:** you can now skip downloading types.zip. If you do, LMeve will use icons from CCP CDN Image Server_
-  * symlinks should work, too: `ln -s /opt/Types/ /opt/lmeve/wwwroot/ccp_img` (OPTIONAL) 
 
 <h3>2. Database setup</h3>
 
-* Import `./data/schema.sql` file to MySQL database before using LMeve. Remember to set the db config options first in `./config/config.php`
+* Import `lmeve/data/schema.sql` file to MySQL database before using LMeve. Remember to set the db config options first in `./config/config.php`
 * Import latest static data dump (can be put in different db schema for clarity, for example you can import lmeve db to `lmeve` schema and static data in `sde_crius`. LMeve will always use SDE schema set in `$LM_EVEDB` variable in `config.php` file)
 You can download latest static data from Steve Ronuken's website: https://www.fuzzwork.co.uk/dump/
   - unpack downloaded `tar.bz2` file: `tar -xjf mysql-latest.tar.bz2`

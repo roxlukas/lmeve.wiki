@@ -24,13 +24,22 @@ or for PHP version lower than 7.0.0:
   
 Please make sure to apply the workaround above BEFORE installing LMeve.
 
+* Downloading LMEve
+
+Assuming LMeve is going to be installed under '/opt/lmeve'
+
+```
+cd /opt
+sudo wget https://github.com/roxlukas/lmeve/archive/master.zip
+unzip master.zip
+mv lmeve-master/ lmeve/
+```
+
 * Configure Apache2
 
 `index.php` and the website itself is in `./wwwroot/` directory. If you can set up your webserver root to this directory, please do so.
 
 *Example:*
-
-Assuming LMeve is going to be installed under '/opt/lmeve'
 
 ```
 Alias /lmeve /opt/lmeve/wwwroot

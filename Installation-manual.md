@@ -6,17 +6,11 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 
 <h3>1. Initial setup</h3>
 
-For Debian/Ubuntu:
-
-**WARNING:** MySQL 5.7 or later has different GROUP BY behaviour - LMeve requires a workaround to work properly until SQL queries are refactored - more details about the workaround are here:
-
-  https://www.sitepoint.com/quick-tip-how-to-permanently-change-sql-mode-in-mysql/
-
-Please make sure to apply the workaround above BEFORE installing LMeve.
+* For Debian/Ubuntu:
 
   `sudo apt-get install php mysql-server php-mysql php-pear apache2 libapache2-mod-php php-cli php-dev libyaml-dev`
 
-Install YAML PECL library for PHP
+* Install YAML PECL library for PHP
 
   `sudo pecl install yaml`
 
@@ -24,7 +18,13 @@ or for PHP version lower than 7.0.0:
 
   `sudo pecl install yaml-1.3.1`
 
-Configure Apache2
+* **WARNING:** MySQL 5.7 or later has different GROUP BY behaviour - LMeve requires a workaround to work properly until SQL queries are refactored - more details about the workaround are here:
+
+  https://www.sitepoint.com/quick-tip-how-to-permanently-change-sql-mode-in-mysql/
+
+Please make sure to apply the workaround above BEFORE installing LMeve.
+
+* Configure Apache2
 
 `index.php` and the website itself is in `./wwwroot/` directory. If you can set up your webserver root to this directory, please do so.
 

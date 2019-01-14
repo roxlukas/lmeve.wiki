@@ -6,9 +6,9 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 
 <h3>1. Initial setup</h3>
 
-* For Debian/Ubuntu:
+* For Debian/Ubuntu 18.04 LTS:
 
-  `sudo apt-get install php mysql-server php-mysql php-pear apache2 libapache2-mod-php php-cli php-dev libyaml-dev`
+  `sudo apt-get install php mysql-server php-mysql php-pear apache2 libapache2-mod-php php-cli php-dev libyaml-dev unzip`
 
 * Install YAML PECL library for PHP
 
@@ -29,6 +29,8 @@ Please make sure to apply the workaround above BEFORE installing LMeve.
 `index.php` and the website itself is in `./wwwroot/` directory. If you can set up your webserver root to this directory, please do so.
 
 *Example:*
+
+Assuming LMeve is going to be installed under '/opt/lmeve'
 
 ```
 Alias /lmeve /opt/lmeve/wwwroot

@@ -13,7 +13,7 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 * Install YAML PECL library for PHP
 
   `sudo pecl install yaml`
-
+  
 or for PHP version lower than 7.0.0:
 
   `sudo pecl install yaml-1.3.1`
@@ -21,7 +21,7 @@ or for PHP version lower than 7.0.0:
 * **WARNING:** MySQL 5.7 or later has different GROUP BY behaviour - LMeve requires a workaround to work properly until SQL queries are refactored - more details about the workaround are here:
 
   https://www.sitepoint.com/quick-tip-how-to-permanently-change-sql-mode-in-mysql/
-
+  
 Please make sure to apply the workaround above BEFORE installing LMeve.
 
 * Configure Apache2

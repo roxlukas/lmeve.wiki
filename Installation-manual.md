@@ -32,11 +32,14 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 
   `service apache2 restart`
 
-* **WARNING:** MySQL 5.7 or later has different GROUP BY behaviour - LMeve requires a workaround to work properly until SQL queries are refactored - more details about the workaround are here:
+* **WARNING:** MySQL 5.7 or later has different GROUP BY behaviour - I have added a workaround, but in case you get database errors similar to this:
+
+```
+"Expression #4 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'Lmeve.apc.corporationName' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+```
+  In case you get errors like the above please go to site below and follow the configuration:
 
   https://www.sitepoint.com/quick-tip-how-to-permanently-change-sql-mode-in-mysql/
-  
-  Please make sure to apply the workaround above BEFORE installing LMeve.
 
 * Downloading LMeve and CCP dependencies
 

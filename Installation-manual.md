@@ -14,7 +14,7 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 
   `sudo pecl install yaml`
   
-or for PHP version lower than 7.0.0:
+  or for PHP version lower than 7.0.0:
 
   `sudo pecl install yaml-1.3.1`
 
@@ -22,7 +22,7 @@ or for PHP version lower than 7.0.0:
 
   https://www.sitepoint.com/quick-tip-how-to-permanently-change-sql-mode-in-mysql/
   
-Please make sure to apply the workaround above BEFORE installing LMeve.
+  Please make sure to apply the workaround above BEFORE installing LMeve.
 
 * Downloading LMEve
 
@@ -69,9 +69,9 @@ $LM_EVEDB='lmeve_sde';
 * Download current `Icons` from EVE Online Toolkit page: https://developers.eveonline.com/resource/resources
 * unpack all PNG files from `Icons/items` to `./wwwroot/ccp_icons/`
   * symlinks will work, too: ` ln -s /opt/Icons/items/ /opt/lmeve/wwwroot/ccp_icons`
-  _**Note:** you can now skip downloading types.zip. If you do, LMeve will use icons from CCP CDN Image Server_
 * Optionally: unpack all PNG files from `Types` to `./wwwroot/ccp_img/` (OPTIONAL)
-  * symlinks should work, too: `ln -s /opt/Types/ ccp_img` (OPTIONAL) 
+  _**Note:** you can now skip downloading types.zip. If you do, LMeve will use icons from CCP CDN Image Server_
+  * symlinks should work, too: `ln -s /opt/Types/ /opt/lmeve/wwwroot/ccp_img` (OPTIONAL) 
 
 <h3>2. Database setup</h3>
 

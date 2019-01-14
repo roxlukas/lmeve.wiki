@@ -10,11 +10,11 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 
   `sudo apt-get install php mysql-server php-mysql php-pear apache2 libapache2-mod-php php-cli php-dev libyaml-dev unzip php-mbstring`
 
-* Install YAML PECL library for PHP
+* Install YAML PECL library for PHP 7.1/7.2
 
   `sudo pecl install yaml`
   
-  or for PHP version lower than 7.0.0:
+  or for PHP version 5.6 or lower:
 
   `sudo pecl install yaml-1.3.1`
 
@@ -27,6 +27,10 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
   save file
 
   `phpenmod -v 7.2 yaml`
+
+  restart apache
+
+  `service apache2 restart`
 
 * **WARNING:** MySQL 5.7 or later has different GROUP BY behaviour - LMeve requires a workaround to work properly until SQL queries are refactored - more details about the workaround are here:
 

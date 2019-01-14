@@ -8,7 +8,7 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
 
 * For Debian/Ubuntu 18.04 LTS:
 
-  `sudo apt-get install php mysql-server php-mysql php-pear apache2 libapache2-mod-php php-cli php-dev libyaml-dev unzip`
+  `sudo apt-get install php mysql-server php-mysql php-pear apache2 libapache2-mod-php php-cli php-dev libyaml-dev unzip php-mbstring`
 
 * Install YAML PECL library for PHP
 
@@ -17,6 +17,13 @@ MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com
   or for PHP version lower than 7.0.0:
 
   `sudo pecl install yaml-1.3.1`
+
+  remember to activate yaml.so in active configuration:
+
+  `vi /etc/php/7.2/mods-available/yaml.ini`
+  `extension=yaml.so`
+  save file
+  `phpenmod -v 7.2 yaml`
 
 * **WARNING:** MySQL 5.7 or later has different GROUP BY behaviour - LMeve requires a workaround to work properly until SQL queries are refactored - more details about the workaround are here:
 
@@ -74,6 +81,16 @@ $LM_EVEDB='lmeve_sde';
 * For multi-site deployment, make sure correct cookie path is set in $LM_COOKIEPATH, for single LMeve deployment you can leave the default
 
 <h3>2. Database setup</h3>
+
+LMeve Database and EVE Static Data are by default in two different databases - this way it's easier to update the EVE Static Data.
+
+```
+CREATE DATABASE lmeve;
+CREATE DATABASE eve_20181214;
+CREATE USER 'lmeve'@'localhost' IDENTIFIED BY 'lmpassword';
+GRANT ALL PRIVILEGES ON `lmeve`.* TO 'lmeve'@'localhost';
+GRANT ALL PRIVILEGES ON `eve_%`.* TO 'lmeve'@'localhost';
+```
 
 * Import `lmeve/data/schema.sql` file to MySQL database before using LMeve. Remember to set the db config options first in `./config/config.php`
 * Import latest static data dump (can be put in different db schema for clarity, for example you can import lmeve db to `lmeve` schema and static data in `sde_crius`. LMeve will always use SDE schema set in `$LM_EVEDB` variable in `config.php` file)

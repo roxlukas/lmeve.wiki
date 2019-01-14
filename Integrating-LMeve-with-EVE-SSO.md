@@ -1,4 +1,5 @@
 # SSO Setup Guide
+_Updated 2019.01.14_
 
 I have mentioned a few times already that LMeve can benefit from EVE SSO, but some players were not sure how to set it up. Don't worry! I've got you covered! Here's a quick guide.
 

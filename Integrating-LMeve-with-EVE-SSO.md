@@ -36,16 +36,6 @@ Go to **"Characters"** module in LMeve and check if your characters are connecte
 
 # Required Scope List
 
-* corporationAssetsRead
-* corporationContactsRead
-* corporationContractsRead
-* corporationFactionalWarfareRead
-* corporationIndustryJobsRead
-* corporationKillsRead
-* corporationMarketOrdersRead
-* corporationMembersRead
-* corporationStructuresRead
-* corporationWalletRead
 * esi-assets.read_corporation_assets.v1
 * esi-contracts.read_corporation_contracts.v1
 * esi-corporations.read_blueprints.v1
@@ -68,5 +58,5 @@ Go to **"Characters"** module in LMeve and check if your characters are connecte
 * esi-markets.read_corporation_orders.v1
 * esi-planets.read_customs_offices.v1
 * esi-search.search_structures.v1
-* esi-wallet.read_corporation_wallet.v1
+* esi-wallet.read_corporation_wallets.v1
 * publicData

@@ -1,5 +1,7 @@
 <h1>Setup instructions</h1>
 
+Updated 2019.01.14
+
 There is no installer currently, so there is some setup work to get LMeve to run
 
 MyEVEcorner wrote an excellent setup guide here: http://myevecorner.blogspot.com/2015/10/comprehensive-lmeve-install.html

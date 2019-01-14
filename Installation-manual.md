@@ -14,15 +14,15 @@ For Debian/Ubuntu:
 
 Please make sure to apply the workaround above BEFORE installing LMeve.
 
-  `sudo apt-get install php5 mysql-server php5-mysql php-pear apache2 libapache2-mod-php5 php5-cli libyaml-dev`
+  `sudo apt-get install php mysql-server php-mysql php-pear apache2 libapache2-mod-php php-cli php-dev libyaml-dev`
 
 Install YAML PECL library for PHP
 
-  `pecl install yaml`
+  `sudo pecl install yaml`
 
 or for PHP version lower than 7.0.0:
 
-  `pecl install yaml-1.3.1`
+  `sudo pecl install yaml-1.3.1`
 
 Configure Apache2
 

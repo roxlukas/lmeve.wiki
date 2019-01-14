@@ -74,8 +74,8 @@ Alias /lmeve /opt/lmeve/wwwroot
 <Directory /opt/lmeve/wwwroot>
     Order allow,deny
     Allow from all
-    #uncomment the line below in Apache 2.4; for Apache 2.2 leave it as it is
-    #Require all granted 
+    #Comment out the line below in Apache 2.2; for Apache 2.4 (default in Ubuntu 18.04) leave it as it is
+    Require all granted 
     Options FollowSymLinks
 </Directory>
 ```

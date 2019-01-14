@@ -82,12 +82,15 @@ Alias /lmeve /opt/lmeve/wwwroot
 
 * Go to `lmeve/config/ directory`, copy `config-dist.php` to `config.php`
 * Set up database credentials and db schemas
+
+**WARNING ** Please change 'lmpassword' to your own!
+
 ```
 //database settings
 $LM_dbhost='localhost';
 $LM_dbname='lmeve';
 $LM_dbuser='lmeve';
-$LM_dbpass='password';
+$LM_dbpass='lmpassword';
 //LMeve will use static data from this database schema. Can be the same as LMeve $LM_dbname,
 //but for the sake of easy SDE updates a different db schema is recommended
 $LM_EVEDB='lmeve_sde';
@@ -98,6 +101,8 @@ $LM_EVEDB='lmeve_sde';
 <h3>2. Database setup</h3>
 
 LMeve Database and EVE Static Data are by default in two different databases - this way it's easier to update the EVE Static Data.
+
+**WARNING ** Please change 'lmpassword' with the same password you set above.
 
 ```
 CREATE DATABASE lmeve;

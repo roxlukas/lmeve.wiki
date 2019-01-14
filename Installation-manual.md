@@ -68,9 +68,9 @@ $LM_EVEDB='lmeve_sde';
 * For multi-site deployment, make sure correct cookie path is set in $LM_COOKIEPATH, for single LMeve deployment you can leave the default
 * Download current `Icons` from EVE Online Toolkit page: https://developers.eveonline.com/resource/resources
 * unpack all PNG files from `Icons/items` to `./wwwroot/ccp_icons/`
-  * symlinks should work, too: `ln -s /opt/Icons/items/ ccp_icons`
+  * symlinks will work, too: ` ln -s /opt/Icons/items/ /opt/lmeve/wwwroot/ccp_icons`
   _**Note:** you can now skip downloading types.zip. If you do, LMeve will use icons from CCP CDN Image Server_
-* unpack all PNG files from `Types` to `./wwwroot/ccp_img/` (OPTIONAL)
+* Optionally: unpack all PNG files from `Types` to `./wwwroot/ccp_img/` (OPTIONAL)
   * symlinks should work, too: `ln -s /opt/Types/ ccp_img` (OPTIONAL) 
 
 <h3>2. Database setup</h3>

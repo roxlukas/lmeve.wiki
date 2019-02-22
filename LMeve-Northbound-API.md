@@ -1077,6 +1077,48 @@ Shows a specific in-space location with it's x,y,z coordinates (from mapDenormal
         }
     ]
 
-## KITS
+## KIT
 
 Shows how much materials are required to finish all tasks in a month.
+
+**Example output**
+
+`api.php?key=<API_KEY>&endpoint=KIT`
+
+    {
+    "34":{
+        "typeID":34,
+        "typeName":"Tritanium",
+        "quantity":10608667
+    },
+    "35":{
+        "typeID":35,
+        "typeName":"Pyerite",
+        "quantity":2652667
+    },
+    "36":{
+        "typeID":36,
+        "typeName":"Mexallon",
+        "quantity":664444
+    },
+    "37":{
+        "typeID":37,
+        "typeName":"Isogen",
+        "quantity":165911
+    },
+    "38":{
+        "typeID":38,
+        "typeName":"Nocxium",
+        "quantity":41422
+    },
+    "39":{
+        "typeID":39,
+        "typeName":"Zydrine",
+        "quantity":19756
+    },
+    "40":{
+        "typeID":40,
+        "typeName":"Megacyte",
+        "quantity":6288
+    }
+    }

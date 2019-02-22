@@ -1079,6 +1079,8 @@ Shows a specific in-space location with it's x,y,z coordinates (from mapDenormal
 
 ## KIT
 
+_LMeve specific endpoint._
+
 Shows how much materials are required to finish all tasks in a month.
 
 **Example output**

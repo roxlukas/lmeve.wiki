@@ -6,7 +6,7 @@ Key must be generated in LMeve GUI. Go to "Settings" -> "LMeve Northbound API", 
 
 `http://lmevehost.com/api.php?key=<API-KEY>&endpoint=<ENDPOINT>[&params=params]`
 
-**output** - optional parameter, can be either **json **or **xml **(defaults to json)
+**output** - optional parameter, can be either **json** or **xml** (defaults to json)
 
 ## ENPOINT can be one of the following:
 

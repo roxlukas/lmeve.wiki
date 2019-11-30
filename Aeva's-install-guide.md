@@ -157,7 +157,7 @@ then change the line `DocumentRoot /var/www/html` for this one `DocumentRoot /va
 `sudo rm -rf /var/www/lmeve/INSTALL`
 
 
-Source:
-https://github.com/roxlukas/lmeve/blob/master/README.md
-https://github.com/roxlukas/lmeve/wiki/Installation-manual
-http://myevecorner.blogspot.com/2015/10/comprehensive-lmeve-install.html
+Source & Inspiration:
+* https://github.com/roxlukas/lmeve/blob/master/README.md
+*https://github.com/roxlukas/lmeve/wiki/Installation-manual
+*http://myevecorner.blogspot.com/2015/10/comprehensive-lmeve-install.html

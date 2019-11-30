@@ -161,6 +161,9 @@ then change the line `DocumentRoot /var/www/html` for this one `DocumentRoot /va
 
 `sudo rm -rf /var/www/lmeve/INSTALL`
 
+**22. Configure a CronJob for API poller
+
+`echo "*/15 * * * * /usr/bin/php /opt/lmeve/bin/poller.php" | crontab`
 
 ***
 

@@ -20,7 +20,9 @@ Before starting, make sure that your OS is up-to-date
 
 **2. (Required) Now lets start to install lmeve and dependencies**
 
-`sudo apt-get -y install php php-mysql php-pear php-cli php-dev php-mbstring apache2 libapache2-mod-php libyaml-dev python-yaml mysql-servermysql-client unzip`
+```
+sudo apt-get -y install php php-mysql php-pear php-cli php-dev php-mbstring apache2 libapache2-mod-php libyaml-dev python-yaml mysql-servermysql-client unzip
+```
 
 **3. (Required) Install yaml package**
 

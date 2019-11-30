@@ -91,13 +91,13 @@ As recommended by other guide, let's create 2 seperate databases for more clarit
 
 `CREATE USER 'lmeve_user'@'localhost' IDENTIFIED BY '<PASSWORD>';`
 
-`GRANT ALL PRIVILEGES ON `lmeve_db`.* TO 'lmeve_user'@'localhost';`
+``` GRANT ALL PRIVILEGES ON `lmeve_db`.* TO 'lmeve_user'@'localhost';```
 
 **14. Create the STATIC_DATA database and configure an user**
 
 `CREATE DATABASE static_db;`
 
-`GRANT ALL PRIVILEGES ON `static_db`.* TO 'lmeve_user'@'localhost';`
+``` GRANT ALL PRIVILEGES ON `static_db`.* TO 'lmeve_user'@'localhost';```
 
 **15. Configure the schemas on the databases**
 

@@ -139,6 +139,7 @@ You have a couple of lines to modify:
 * `$LM_dbpass='password';` the password for the database user configured on 13. as `<PASSWORD>`
 * `$LM_EVEDB='eve_tia100_dbo';` the name of STATIC database that configured on 14. as `static_db`
 * `$LM_SALT='abcde12345';` change the string for any random entry
+* `$SSOENABLED=FALSE;` change the value for TRUE if you plan to use EVE ONLINE SSO
 * `$SSO_REDIRECT_URL='https://lmeve.com/ssologin.php';` change for your own fallback url configured on 16.
 * `$SSO_CLIENT_ID='sso_client_id';` change for your SSO CLIENT configured on 16.
 * `$SSO_CLIENT_SECRET='sso_client_secret';` change for your SSO CLIENT SECRET configured on 16.
@@ -167,7 +168,7 @@ then change the line `DocumentRoot /var/www/html` for this one `DocumentRoot /va
 
 **22. Configure a CronJob for API poller
 
-`echo "*/15 * * * * /usr/bin/php /opt/lmeve/bin/poller.php" | crontab`
+`echo "*/15 * * * * /usr/bin/php /var/www/lmeve/bin/poller.php" | crontab`
 
 ***
 

@@ -60,7 +60,9 @@ sudo apt-get -y install php php-mysql php-pear php-cli php-dev php-mbstring apac
 
 `sudo unzip Invasion_1.0_Icons.zip`
 
-`sudo ln -s /var/www/lmeve/wwwroot/download/Icons/items/ /var/www/lmeve/wwwroot/ccp_icons/`
+`sudo rm -rf /var/www/lmeve/wwwroot/ccp_icons`
+
+`sudo ln -s /var/www/lmeve/wwwroot/download/Icons/items /var/www/lmeve/wwwroot/ccp_icons`
 
 **10. Download the images and create a symlink to the dicrectory**
 
@@ -68,7 +70,9 @@ sudo apt-get -y install php php-mysql php-pear php-cli php-dev php-mbstring apac
 
 `sudo unzip Invasion_1.0_Types.zip`
 
-`sudo ln -s /var/www/lmeve/wwwroot/download/Types/ /var/www/lmeve/wwwroot/ccp_img/`
+`sudo rm -rf /var/www/lmeve/wwwroot/ccp_img`
+
+`sudo ln -s /var/www/lmeve/wwwroot/download/Types /var/www/lmeve/wwwroot/ccp_img`
 
 
 ## MySQL Configuration
